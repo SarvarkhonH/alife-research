@@ -3,7 +3,7 @@
 > **Nothing was built. This project has no simulator, no code and no runs, so it has no experimental results.**
 >
 > **Status (2026-11-29):** the idea of building artificial life from scratch is **archived**. So is the BFF question.
-> One question about evolving the ABI brain remains a candidate. **It has not been approved to start.**
+> The ABI + evolution question was kept as a candidate at first, then **archived later the same day**.
 
 This is an open record of a desk review: what we considered, what others had already done, why we stopped and
 what we got wrong. The proposals here are **not results**.
@@ -13,7 +13,7 @@ what we got wrong. The proposals here are **not results**.
 | [LITERATURE.md](LITERATURE.md) | earlier work, including Tierra, Avida and BFF, how it compares with our idea, and how closely each source was read |
 | [PROPOSAL.md](PROPOSAL.md) | the first architecture idea and the BFF question (both archived) |
 | [ARCHIVE.md](ARCHIVE.md) | why we stopped, our mistakes and corrections, and the rules for reopening |
-| [HYPOTHESIS.md](HYPOTHESIS.md) | the candidate ABI + evolution question, with its pass, fail and stop rules |
+| [HYPOTHESIS.md](HYPOTHESIS.md) | the archived ABI + evolution question, with its pass, fail and stop rules |
 
 ## What is known and what is not
 | statement | status |

@@ -17,7 +17,7 @@ Desk review, 2026-11-29. **This was a limited search. "Not found" does not mean 
 | Avida with limited resources, [Chow et al. 2004](https://resolver.caltech.edu/CaltechAUTHORS:20141119-110450767) | different limited resources were enough for organisms to split into varied groups | search snippet only | X |
 | Avida with parasites, [Zaman et al. 2014](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002023) | EQU in 17/50 with parasites, 0/50 without | compared with evolution without parasites, not a neutral model | A |
 | Avida population size, [LaBar & Adami 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5140054/) | small and large populations grew longer genomes in different ways (100 populations per size) | 47 of the populations of 10 went extinct | A |
-| Learning in Avida, [Pontes et al. 2020](https://doi.org/10.1086/706252) | associative learning evolved from a non-learning ancestor. Environments that were stable across generations favoured reflexes. Those that changed between generations but stayed stable within a life favoured learning | **closest work to our candidate question. The full text has not been read.** Abstract and [press release](https://www.eurekalert.org/news-releases/855198) only | X |
+| Learning in Avida, [Pontes et al. 2020](https://doi.org/10.1086/706252) | associative learning evolved from a non-learning ancestor. Environments that were stable across generations favoured reflexes. Those that changed between generations but stayed stable within a life favoured learning | **closest work to our archived ABI + evolution question. The full text has not been read.** Abstract and [press release](https://www.eurekalert.org/news-releases/855198) only | X |
 | Amoeba, Pargellis 1996 | self-copying programs appeared from random starts | paper not opened | X |
 | Origin of replicators in Avida, [C G et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5686406) | a check of all 8-instruction sequences found 914 replicators, which differed in how well they could evolve | may not carry over to other systems | A |
 | AlChemy, [Mathis et al. 2024](https://arxiv.org/abs/2408.12137) | revisits an artificial chemistry based on lambda calculus | full text not opened | X |
@@ -57,7 +57,7 @@ summary**.
 ## 4. Evolution of learning in neural agents
 ABI's earlier [evolution literature check](https://github.com/SarvarkhonH/artificial-biological-intelligence/blob/archive/open-record/research/LITERATURE_EVO.md)
 covers Polyworld, NAGI, Soltoggio and others. It looked for five properties in one system and did not find them all
-together. **The candidate question uses a simpler task and does not cover all five**, so that gap does not make the
+together. **The archived ABI + evolution question uses a simpler task and does not cover all five**, so that gap does not make the
 question new. That check was not repeated for this review.
 
 ## 5. What we did not show

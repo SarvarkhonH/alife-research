@@ -6,6 +6,11 @@
 The decision followed two AI-written reviews. It was **not based on an experiment**, because none was run. It does
 not show that either idea cannot work.
 
+**Later decision, 2026-11-29:** the ABI + evolution question is also archived and is no longer an active candidate.
+It is tied to the old ABI brain, and evolution would not change the learning mechanism itself. No stop rule was
+triggered. The wider goal of artificial biological intelligence remains. The new research direction is separate and
+has no experimental support yet. These archived results are **not evidence that it is right**.
+
 ## Reasons
 **From-scratch ALIFE**
 1. Its main parts had already been studied, and rebuilding them would not be a new result.
@@ -41,4 +46,5 @@ For the BFF question, the first review also recommended these conditions:
 1. Passing the literature and definition gates in [PROPOSAL.md](PROPOSAL.md).
 2. A new protocol approved by the owner before any code or run.
 
-Calling a question a "candidate" does not give permission to start it.
+For the ABI + evolution question, [HYPOTHESIS.md](HYPOTHESIS.md) keeps its original rules. Reopening it needs a
+separate owner decision. Calling a question a "candidate" never gave permission to start it.

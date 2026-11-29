@@ -1,4 +1,12 @@
-# Candidate question: ABI + evolution
+# Archived question: ABI + evolution
+
+> **ARCHIVED by the owner on 2026-11-29. This is no longer an active candidate. Nothing was run.**
+> - **Why:** the question is tied to the old ABI brain (spiking neurons, STDP and dopamine). Evolution would change
+>   only some of its parameters and innate biases, **not the learning mechanism itself**. That does not fit the new
+>   aim of not choosing the mechanism in advance.
+> - This was a decision about direction. **No stop rule below was triggered**, and gate 0 was never completed. It is
+>   not evidence for or against the question.
+> - Everything below, including the next note, is the text from before this decision. Its criteria are unchanged.
 
 > **Not started and not approved.** The owner accepted this question and its stop rules on 2026-11-29, and later
 > that day kept it as a candidate. **This is not a protocol.** Going ahead, the protocol, genome code and runs each
